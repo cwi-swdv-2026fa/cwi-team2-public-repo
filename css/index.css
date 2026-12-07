@@ -34,3 +34,15 @@
     background-color: #0d6efd;
     color: white;
 }
+
+/* Frequently asked questions button style*/
+.faq-button {
+    background-color: #b94f70;
+    color: white;
+    padding: 10px 25px;
+}
+
+.faq-button:hover {
+    background-color: #a43f60;
+    color: white;
+}
