@@ -1,21 +1,113 @@
+:root {
+    --color-background: #FFF5E5;
+    --color-heading: #79503D;
+    --color-action: #B94F70;
+    --color-action-hover: #B8D5C1;
+    --color-decorative: #F7CDD3;
+    --color-accent: #E9C46A;
+    --color-text: #4A352B;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+h1, h2, h3, h4 {
+    color: var(--color-heading);
+}
+
+h1 {
+  text-align: center;
+  padding: 20px 0;
+  margin: 0;
+  font-size: 39px;
+  letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 31px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+.description {
+    font-size: 14px;
+}
+
+a {
+    color: var(--color-action);
+}
+
+a:hover {
+    color: var(--color-heading);
+}
+
+button,
+.btn {
+    border-color: var(--color-action);
+    background-color: var(--color-action);
+    color: #fff;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+button:hover,
+.btn:hover {
+    border-color: var(--color-action-hover);
+    background-color: var(--color-action-hover);
+    color: var(--color-heading);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.decorative-section {
+    background-color: var(--color-decorative);
+}
+
+.accent {
+    color: var(--color-accent);
+}
+
 .logo {
-    position: fixed;
-    top: 10px;
-    left: 10px;
-    width: 120px;
+    position: static;
+    width: 80px;
+    height: auto;
 }
 
 .header {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
     padding: 15px 30px;
-    background-color: #f8f9fa;
+    background-color: var(--color-decorative);
+}
+
+.header h1 {
+    margin: 0;
+    text-align: center;
 }
 
 .header-buttons {
-    display: flex;
-    gap: 10px;
+    justify-self: end;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: clamp(240px, 40vw, 450px);
+    object-fit: cover;
 }
 
 .btn {
@@ -26,11 +118,12 @@
 }
 
 .sign-in {
-    border: 1px solid #0d6efd;
-    color: #0d6efd;
+    border: 1px solid var(--color-action);
+    background-color: transparent;
+    color: var(--color-action);
 }
 
 .cart {
-    background-color: #0d6efd;
+    background-color: var(--color-action);
     color: white;
 }
