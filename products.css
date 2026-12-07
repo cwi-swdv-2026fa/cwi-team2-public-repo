@@ -1,0 +1,181 @@
+/* The Little Oven Bakery - Products Page */
+
+/* Page background and heading */
+body {
+    background-color: #fffaf4;
+    color: #49382f;
+}
+
+header.container {
+    max-width: 900px;
+}
+
+header.container h1 {
+    color: #6f3f2b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+header.container p {
+    color: #806b5e;
+    font-size: 1.1rem;
+}
+
+/* Product cards */
+.product-container .card {
+    height: 100%;
+    overflow: hidden;
+    background-color: #fff;
+    border: 1px solid #eadfd4;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(75, 48, 31, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-container .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(75, 48, 31, 0.13);
+}
+
+.product-container .card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+}
+
+.product-container .card-title {
+    color: #6f3f2b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.65rem;
+}
+
+.product-container .card-text {
+    color: #75665d;
+    line-height: 1.5;
+    min-height: 3rem;
+}
+
+.product-container .card-body h6 {
+    color: #8a4f32;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 0.25rem 0 1rem;
+}
+
+/* Image area: replace the placeholder text with an <img> when photos are ready */
+.product-image {
+    min-height: 175px;
+    padding: 1rem;
+    background: linear-gradient(135deg, #f6e9d9, #fdf5eb) !important;
+    color: #987b65;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    font-style: italic;
+    letter-spacing: 0.02em;
+}
+
+.product-image img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* Nutrition facts */
+.product-container details {
+    padding: 0.65rem 0.75rem;
+    margin-top: auto;
+    background-color: #fbf5ee;
+    border: 1px solid #eee1d4;
+    border-radius: 8px;
+}
+
+.product-container details summary {
+    color: #79513b;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.product-container details summary:hover {
+    color: #a45f37;
+}
+
+.product-container details small {
+    display: block;
+    color: #75665d;
+    line-height: 1.7;
+    padding-top: 0.65rem;
+}
+
+/* Quantity fields */
+.product-container label {
+    color: #59483e;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.product-container input[type="number"] {
+    border-color: #dfd0c2;
+    border-radius: 7px;
+}
+
+.product-container input[type="number"]:focus {
+    border-color: #b87952;
+    box-shadow: 0 0 0 0.2rem rgba(184, 121, 82, 0.18);
+}
+
+/* Add-to-cart buttons */
+.product-container .add-to-cart {
+    width: 100%;
+    margin-top: auto;
+    background-color: #8a4f32;
+    border-color: #8a4f32;
+    border-radius: 7px;
+    font-weight: 600;
+    padding: 0.65rem 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.product-container .add-to-cart:hover,
+.product-container .add-to-cart:focus {
+    background-color: #6f3f2b;
+    border-color: #6f3f2b;
+}
+
+.product-container .add-to-cart:focus-visible {
+    outline: 3px solid rgba(138, 79, 50, 0.3);
+    outline-offset: 2px;
+}
+
+/* Small-screen refinements */
+@media (max-width: 575.98px) {
+    header.container {
+        padding-top: 2.5rem !important;
+        padding-bottom: 2rem !important;
+    }
+
+    .product-container .card-body {
+        padding: 1rem;
+    }
+
+    .product-image {
+        min-height: 150px;
+    }
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .product-container .card,
+    .product-container .add-to-cart {
+        transition: none;
+    }
+
+    .product-container .card:hover {
+        transform: none;
+    }
+}
