@@ -104,10 +104,22 @@ a:focus-visible {
     justify-self: end;
 }
 
+.carousel-caption {
+    background-color: rgba(255, 245, 229, 0.6);
+    padding: 10px 16px;
+    border-radius: 8px;
+}
 .carousel-item img {
     width: 100%;
     height: clamp(240px, 40vw, 450px);
     object-fit: cover;
+}
+.carousel-caption h5 {
+    color: var(--color-heading);
+}
+
+.carousel-caption p {
+    color: var(--color-text);
 }
 
 .btn {
@@ -125,5 +137,17 @@ a:focus-visible {
 
 .cart {
     background-color: var(--color-action);
+    color: white;
+}
+
+/* Frequently asked questions button style*/
+.faq-button {
+    background-color: #b94f70;
+    color: white;
+    padding: 10px 25px;
+}
+
+.faq-button:hover {
+    background-color: #a43f60;
     color: white;
 }
