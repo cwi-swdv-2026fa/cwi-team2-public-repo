@@ -20,6 +20,14 @@ footer {
     flex-grow: 1;
 }
 
+h1 {
+  text-align: center;
+  padding: 20px 0;
+  margin: 0;
+  font-size: 39px;
+  letter-spacing: 1px;
+  color: var(--color-heading);
+}
 /* Page Header*/
 .header {
     display: grid;
@@ -32,12 +40,6 @@ footer {
 .header h1 {
     margin: 0;
     text-align: center;
-    text-align: center;
-    padding: 20px 0;
-    margin: 0;
-    font-size: 39px;
-    letter-spacing: 1px;
-    color: var(--color-heading);
 }
 
 .header-buttons {
@@ -49,6 +51,7 @@ footer {
     padding: 10px 20px;
     border-radius: 5px;
     font-weight: bold;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .sign-in {
@@ -75,7 +78,7 @@ header.container {
 
 header.container h1 {
     color: var(--color-heading);
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 700;
     margin-bottom: 0.75rem;
