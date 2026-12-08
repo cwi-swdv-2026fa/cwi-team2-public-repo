@@ -8,6 +8,60 @@
     --color-text: #4A352B;
 }
 
+.flex-wrapper {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+footer {
+    background-color: var(--color-decorative);
+    flex-grow: 1;
+}
+
+/* Page Header*/
+.header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--color-decorative);
+}
+
+.header h1 {
+    margin: 0;
+    text-align: center;
+    text-align: center;
+    padding: 20px 0;
+    margin: 0;
+    font-size: 39px;
+    letter-spacing: 1px;
+    color: var(--color-heading);
+}
+
+.header-buttons {
+    justify-self: end;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.sign-in {
+    border: 1px solid var(--color-action);
+    background-color: transparent;
+    color: var(--color-action);
+}
+
+.cart {
+    background-color: var(--color-action);
+    color: white;
+}
+
 /* Page Heading */
 .logo {
     position: static;

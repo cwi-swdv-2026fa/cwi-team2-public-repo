@@ -8,6 +8,18 @@
     --color-text: #4A352B;
 }
 
+.flex-wrapper {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+footer {
+    background-color: var(--color-decorative);
+    flex-grow: 1;
+}
+
 body {
     margin: 0;
     background-color: var(--color-background);
