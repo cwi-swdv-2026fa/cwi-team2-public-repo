@@ -1,3 +1,12 @@
+:root {
+    --color-background: #FFF5E5;
+    --color-heading: #79503D;
+    --color-action: #B94F70;
+    --color-action-hover: #B8D5C1;
+    --color-decorative: #F7CDD3;
+    --color-accent: #E9C46A;
+    --color-text: #4A352B;
+}
 
 /* Page Heading */
 .logo {
