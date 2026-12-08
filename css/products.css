@@ -143,13 +143,23 @@ header.container p {
     box-shadow: 0 0 0 0.2rem rgba(184, 79, 112, 0.18);
 }
 
-/* Add to Cart Buttons */
+
+/* Add-to-cart buttons */
 .product-container .add-to-cart {
     width: 100%;
     margin-top: auto;
+    background-color: var(--color-action);
+    border-color: var(--color-action);
+    color: #fff;
     border-radius: 7px;
     font-weight: 600;
     padding: 0.65rem 1rem;
+}
+
+.product-container .add-to-cart:hover {
+    background-color: var(--color-action-hover);
+    border-color: var(--color-action-hover);
+    color: var(--color-heading);
 }
 
 /* Small Screen Refinements */
