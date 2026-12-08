@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+<link rel="stylesheet" href="css/products.css">
+
+</head>
+<body class="flex-wrapper">
+    <!-- Main Website Header -->
+    <header class="header">
+        <img src="images/cupcake.png" alt="Logo" class="logo">
+
+        <h1>Welcome to A La Bakery</h1>
+
+        <div class="header-buttons">
+            <a href="signin.html" class="btn sign-in">Sign In</a>
+            <a href="cart.html" class="btn cart">🛒 Cart</a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="products.html">Products</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Heading -->
+    <header class="container text-center py-5">
+        <h1>Fresh From Our Oven</h1>
+        <p>Homemade goodness, baked fresh with love.</p>
+    </header>
+
+    <!-- Product Catalog -->
+    <main class="container pb-5">
+
+        <div class="row g-4 product-container">
+
+            <!-- Product 001: Chocolate Chip Cookies -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Chip Cookies</h5>
+                        <p class="card-text">Classic homemade cookies loaded with chocolate chips.</p>
+                        <h6>$2.00 each</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 cookie<br>
+                                Calories: 220<br>
+                                Total Fat: 11g<br>
+                                Saturated Fat: 6g<br>
+                                Cholesterol: 25mg<br>
+                                Sodium: 150mg<br>
+                                Carbohydrates: 30g<br>
+                                Dietary Fiber: 1g<br>
+                                Total Sugars: 18g<br>
+                                Protein: 3g
+                            </small>
+                        </details>
+
+                        <label for="quantity-001">Quantity:</label>
+                        <input type="number" id="quantity-001"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="001">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 002: Peanut Butter Cookies -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Peanut Butter Cookies</h5>
+                        <p class="card-text">Soft, delicious peanut butter cookies made from scratch.</p>
+                        <h6>$2.00 each</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 cookie<br>
+                                Calories: 210<br>
+                                Total Fat: 11g<br>
+                                Saturated Fat: 3g<br>
+                                Cholesterol: 15mg<br>
+                                Sodium: 140mg<br>
+                                Carbohydrates: 26g<br>
+                                Dietary Fiber: 1g<br>
+                                Total Sugars: 14g<br>
+                                Protein: 4g
+                            </small>
+                        </details>
+
+                        <label for="quantity-002">Quantity:</label>
+                        <input type="number" id="quantity-002"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="002">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 003: Sourdough Bread -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Sourdough Bread</h5>
+                        <p class="card-text">Freshly baked sourdough with a golden, crispy crust.</p>
+                        <h6>$7.00 per loaf</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 slice<br>
+                                Calories: 130<br>
+                                Total Fat: 0.5g<br>
+                                Saturated Fat: 0g<br>
+                                Cholesterol: 0mg<br>
+                                Sodium: 240mg<br>
+                                Carbohydrates: 27g<br>
+                                Dietary Fiber: 1g<br>
+                                Total Sugars: 0g<br>
+                                Protein: 4g
+                            </small>
+                        </details>
+
+                        <label for="quantity-003">Quantity:</label>
+                        <input type="number" id="quantity-003"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="003">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 004: Cinnamon Rolls -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Cinnamon Rolls</h5>
+                        <p class="card-text">Soft cinnamon rolls topped with sweet homemade icing.</p>
+                        <h6>$4.00 each</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 roll<br>
+                                Calories: 350<br>
+                                Total Fat: 13g<br>
+                                Saturated Fat: 6g<br>
+                                Cholesterol: 35mg<br>
+                                Sodium: 320mg<br>
+                                Carbohydrates: 53g<br>
+                                Dietary Fiber: 2g<br>
+                                Total Sugars: 24g<br>
+                                Protein: 6g
+                            </small>
+                        </details>
+
+                        <label for="quantity-004">Quantity:</label>
+                        <input type="number" id="quantity-004"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="004">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 005: Blueberry Muffins -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Blueberry Muffins</h5>
+                        <p class="card-text">Fluffy muffins filled with sweet, juicy blueberries.</p>
+                        <h6>$3.00 each</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 muffin<br>
+                                Calories: 380<br>
+                                Total Fat: 16g<br>
+                                Saturated Fat: 3g<br>
+                                Cholesterol: 40mg<br>
+                                Sodium: 290mg<br>
+                                Carbohydrates: 54g<br>
+                                Dietary Fiber: 2g<br>
+                                Total Sugars: 28g<br>
+                                Protein: 5g
+                            </small>
+                        </details>
+
+                        <label for="quantity-005">Quantity:</label>
+                        <input type="number" id="quantity-005"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="005">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 006: Banana Bread -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Banana Bread</h5>
+                        <p class="card-text">Moist homemade banana bread baked fresh.</p>
+                        <h6>$6.00 per loaf</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 slice<br>
+                                Calories: 210<br>
+                                Total Fat: 8g<br>
+                                Saturated Fat: 2g<br>
+                                Cholesterol: 30mg<br>
+                                Sodium: 180mg<br>
+                                Carbohydrates: 33g<br>
+                                Dietary Fiber: 1g<br>
+                                Total Sugars: 17g<br>
+                                Protein: 3g
+                            </small>
+                        </details>
+
+                        <label for="quantity-006">Quantity:</label>
+                        <input type="number" id="quantity-006"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="006">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 007: Fudge Brownies -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Fudge Brownies</h5>
+                        <p class="card-text">Rich chocolate brownies with a soft, fudgy center.</p>
+                        <h6>$3.00 each</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 brownie<br>
+                                Calories: 240<br>
+                                Total Fat: 12g<br>
+                                Saturated Fat: 7g<br>
+                                Cholesterol: 35mg<br>
+                                Sodium: 120mg<br>
+                                Carbohydrates: 32g<br>
+                                Dietary Fiber: 2g<br>
+                                Total Sugars: 23g<br>
+                                Protein: 3g
+                            </small>
+                        </details>
+
+                        <label for="quantity-007">Quantity:</label>
+                        <input type="number" id="quantity-007"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="007">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 008: Vanilla Cupcakes -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Vanilla Cupcakes</h5>
+                        <p class="card-text">Classic vanilla cupcakes topped with buttercream frosting.</p>
+                        <h6>$3.00 each</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 cupcake<br>
+                                Calories: 290<br>
+                                Total Fat: 13g<br>
+                                Saturated Fat: 7g<br>
+                                Cholesterol: 45mg<br>
+                                Sodium: 210mg<br>
+                                Carbohydrates: 41g<br>
+                                Dietary Fiber: 0g<br>
+                                Total Sugars: 29g<br>
+                                Protein: 3g
+                            </small>
+                        </details>
+
+                        <label for="quantity-008">Quantity:</label>
+                        <input type="number" id="quantity-008"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="008">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 009: Chocolate Cake -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Cake</h5>
+                        <p class="card-text">Rich chocolate cake made with our homemade recipe.</p>
+                        <h6>$25.00 per cake</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 slice (1/12 cake)<br>
+                                Calories: 410<br>
+                                Total Fat: 20g<br>
+                                Saturated Fat: 9g<br>
+                                Cholesterol: 65mg<br>
+                                Sodium: 320mg<br>
+                                Carbohydrates: 56g<br>
+                                Dietary Fiber: 3g<br>
+                                Total Sugars: 38g<br>
+                                Protein: 5g
+                            </small>
+                        </details>
+
+                        <label for="quantity-009">Quantity:</label>
+                        <input type="number" id="quantity-009"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="009">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 010: Apple Pie -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Apple Pie</h5>
+                        <p class="card-text">Traditional apple pie with cinnamon and flaky crust.</p>
+                        <h6>$18.00 per pie</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 slice (1/8 pie)<br>
+                                Calories: 320<br>
+                                Total Fat: 15g<br>
+                                Saturated Fat: 5g<br>
+                                Cholesterol: 10mg<br>
+                                Sodium: 220mg<br>
+                                Carbohydrates: 45g<br>
+                                Dietary Fiber: 2g<br>
+                                Total Sugars: 24g<br>
+                                Protein: 3g
+                            </small>
+                        </details>
+
+                        <label for="quantity-010">Quantity:</label>
+                        <input type="number" id="quantity-010"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="010">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 011: Cinnamon Swirl Bread -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Cinnamon Swirl Bread</h5>
+                        <p class="card-text">Fresh bread filled with a sweet cinnamon swirl.</p>
+                        <h6>$7.00 per loaf</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 slice<br>
+                                Calories: 150<br>
+                                Total Fat: 3g<br>
+                                Saturated Fat: 1g<br>
+                                Cholesterol: 15mg<br>
+                                Sodium: 190mg<br>
+                                Carbohydrates: 28g<br>
+                                Dietary Fiber: 1g<br>
+                                Total Sugars: 8g<br>
+                                Protein: 4g
+                            </small>
+                        </details>
+
+                        <label for="quantity-011">Quantity:</label>
+                        <input type="number" id="quantity-011"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="011">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 012: Dinner Rolls -->
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="card h-100">
+                    <div class="product-image bg-light d-flex align-items-center justify-content-center">
+                        Image Placeholder
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Dinner Rolls</h5>
+                        <p class="card-text">Soft, buttery rolls perfect for family dinners.</p>
+                        <h6>$8.00 per dozen</h6>
+
+                        <details class="mb-3">
+                            <summary>Nutrition Facts</summary>
+                            <small>
+                                Serving Size: 1 roll<br>
+                                Calories: 130<br>
+                                Total Fat: 3.5g<br>
+                                Saturated Fat: 1.5g<br>
+                                Cholesterol: 10mg<br>
+                                Sodium: 180mg<br>
+                                Carbohydrates: 21g<br>
+                                Dietary Fiber: 1g<br>
+                                Total Sugars: 3g<br>
+                                Protein: 4g
+                            </small>
+                        </details>
+
+                        <label for="quantity-012">Quantity:</label>
+                        <input type="number" id="quantity-012"
+                            class="form-control mb-3" min="1" value="1">
+
+                        <button type="button" class="btn btn-primary add-to-cart"
+                            data-product-id="012">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="text-center py-4">
+        <div class="container">
+            <h4>A La Bakery</h4>
+            <p>Freshly baked, locally delivered.</p>
+            <p>Email: info@alabakery.com</p>
+            <p>&copy; 2026 A La Bakery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Cart JavaScript -->
+    <script src="js/cart.js"></script>
+
+</body>
+</html>
